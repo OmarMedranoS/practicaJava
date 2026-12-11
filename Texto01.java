@@ -30,9 +30,8 @@ static int contarVocales(String texto){
 }
 
 static String obtenerInverso(String texto){
-
-    String inverso = new StringBuilder(texto).reverse().toString();
-    return inverso;
+ 
+    return  new StringBuilder(texto).reverse().toString();
 }
 
 
@@ -69,7 +68,7 @@ public static void main(String[] args) {
     System.out.println("Palabras en la frase: "+contarPalabras(frase));  
     System.out.println("Vocales: "+ contarVocales(frase));
     System.out.println("Cadena inversa: "+ obtenerInverso(frase)); 
-    System.out.println("Es palindromo? : "+ esPalindromo(frase));
+    System.out.println("Es palindromo? : "+ (esPalindromo(frase)?"si":"no"));
     sc.close();
 }
 }
